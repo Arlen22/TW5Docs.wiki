@@ -1,0 +1,3 @@
+==Welcome to the TW5Docs wiki!==
+
+*We can edit in MediaWiki mode and port it directly to Wikibooks. We won't have templates, but that's not real important here.
