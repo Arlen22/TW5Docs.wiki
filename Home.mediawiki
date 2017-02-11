@@ -5,5 +5,5 @@
 
 == What are our options? ==
 
-*http://tiddlywiki.com/ - The home site, which is a TiddlyWiki. Very good idea, and very complete, but requires GitHub pull requests to update.
-*http://en.wikibooks.org/ - The WikiBooks site is very easy to use and completely customizable. It uses the MediaWiki syntax, which is not all that different, especially for lists.
+*[http://tiddlywiki.com/] - The home site, which is a TiddlyWiki. Very good idea, and very complete, but requires GitHub pull requests to update.
+*[http://en.wikibooks.org/] - The WikiBooks site is very easy to use and completely customizable. It uses the MediaWiki syntax, which is not all that different, especially for lists.
