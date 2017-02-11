@@ -20,33 +20,31 @@ Unless you have a specific reason to do otherwise, using these as state tiddlers
 
 example:
 
-`
-<!-- State tiddler title is prefixed with '$:/temp/' -->
-<$select
-    tiddler='$:/temp/SomeTiddler'
->
-    <!-- Blank option is the first value -->
-    <option
-        value=''
+    <!-- State tiddler title is prefixed with '$:/temp/' -->
+    <$select
+        tiddler='$:/temp/SomeTiddler'
     >
-        --
-    </option>
-    <$list
-         filter='[tag[SelectOptions]]'
-    >
-        <!-- The value=Value parmeter in the option tag lets you have a clean list even when you have long or complex tiddler titles-->
+        <!-- Blank option is the first value -->
         <option
-            value=<<currentTiddler>>
+            value=''
         >
-            <!-- Nested view widgets let you use the caption field, but uses the title if there isn't a caption -->
-            <$view
-                field='caption'
-            >
-                <$view
-                    field='title'
-                />
-            </$view>
+            --
         </option>
-    </$list>
-</$select>
-`
+        <$list
+             filter='[tag[SelectOptions]]'
+        >
+            <!-- The value=Value parmeter in the option tag lets you have a clean list even when you have long or complex tiddler titles-->
+            <option
+                value=<<currentTiddler>>
+            >
+                <!-- Nested view widgets let you use the caption field, but uses the title if there isn't a caption -->
+                <$view
+                    field='caption'
+                >
+                    <$view
+                        field='title'
+                    />
+                </$view>
+            </option>
+        </$list>
+    </$select>
