@@ -7,4 +7,4 @@
 
 *[http://tiddlywiki.com/] - The home site, which is a TiddlyWiki. Very good idea, and very complete, but requires GitHub pull requests to update.
 *[http://en.wikibooks.org/] - The WikiBooks site is very easy to use and completely customizable. It uses the MediaWiki syntax, which is not all that different, especially for lists.
-* [Reddit Wiki](https://www.reddit.com/r/TiddlyWiki5/wiki/index) - Community elected editors of wiki can edit the wiki, which ensures quality. Uses github markdown, which ensures simplcity. 
+* [https://www.reddit.com/r/TiddlyWiki5/wiki/index Reddit Wiki] - Community elected editors of wiki can edit the wiki, which ensures quality. Uses github markdown, which ensures simplcity. 
