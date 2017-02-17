@@ -9,3 +9,4 @@
 *[http://en.wikibooks.org/] - The WikiBooks site is very easy to use and completely customizable. It uses the MediaWiki syntax, which is not all that different, especially for lists.
 * [https://www.reddit.com/r/TiddlyWiki5/wiki/index Reddit Wiki] - Community elected editors of wiki can edit the wiki, which ensures quality. Uses github markdown, which ensures simplcity. 
 ** Can many people be allowed to edit? -Arlen
+** Yes. The privilege to edit wiki can be given to anyone at moderator's discretion. Currently the moderators are JWD and Thomas Elmiger- Riz
