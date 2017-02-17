@@ -12,6 +12,6 @@
 ** Not hard to control editors here :)
 *[http://en.wikibooks.org/] - The WikiBooks site is very easy to use and completely customizable. It uses the MediaWiki syntax, which is not all that different, especially for lists.
 ** On Wikibooks, anyone can edit and contribute, but seriously disruptive users can be blocked, and IP addresses can be banned, if necessary. It works pretty good.
+** Templates are very useful and allow an easy way to input information without worrying about the formatting. They are the bed rock of Wikipedia and can be used quite easily in any other MediaWiki project.
 * [https://www.reddit.com/r/TiddlyWiki5/wiki/index Reddit Wiki] - Community elected editors of wiki can edit the wiki, which ensures quality. Uses github markdown, which ensures simplcity. 
-** Can many people be allowed to edit? -Arlen
-*** Yes. The privilege to edit wiki can be given to anyone at moderator's discretion. Currently the moderators are JWD and Thomas Elmiger- Riz
+** The privilege to edit wiki can be given to anyone at moderator's discretion. Currently the moderators are JWD and Thomas Elmiger - Riz
