@@ -3,6 +3,9 @@
 *The purpose of this wiki is to act as a central gathering point while we explore our options for documentation. Feel free to use the issues feature of this repository as a place for discussion on specific topics. 
 *We can edit in MediaWiki mode and port it directly to Wikibooks later. We won't have templates here, but that's not real important.
 
+;Current discussions: MediaWiki vs Reddit Wiki
+:[https://github.com/Arlen22/TW5Docs/issues/3]
+
 == What are our options? ==
 
 *[http://tiddlywiki.com/] - The home site, which is a TiddlyWiki. Very good idea, and very complete, but requires GitHub pull requests to update.
